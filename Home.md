@@ -8,7 +8,7 @@ ting å fikse i koden
 - [ ] Error Handling
 - [ ] Logging
 - [ ] Caching
-- [ ] API
+- [x] API
 - [ ] Authentication & authorization
 - [ ] Pipelines for production and build
 - [ ] Unit testing
