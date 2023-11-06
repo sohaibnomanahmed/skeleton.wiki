@@ -13,4 +13,5 @@ ting å fikse i koden
 - [ ] Pipelines for production and build
 - [ ] Unit testing
 - [ ] Integration and API test
-- [ ] Some Good Framework examples like Google Fonts (Text), Provider (Statemanagment), Go Router (Routing), http (API web handling), Native Spalsh and Launcher Icon (Bootup)
+- [ ] Some Good Framework examples like 
+* - [ ] Google Fonts (Text), Provider (Statemanagment), Go Router (Routing), http (API web handling), Native Spalsh and Launcher Icon (Bootup)
