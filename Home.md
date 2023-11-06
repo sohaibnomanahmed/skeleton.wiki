@@ -8,14 +8,13 @@ ting å fikse i koden
 - [ ] Error Handling
 - [ ] Logging
 - [ ] Caching
-- [x] API
 - [ ] Authentication & authorization
 - [ ] Pipelines for production and build
 - [ ] Unit testing
 - [ ] Integration and API test
 - [ ] Some Good Framework examples like 
 * - [ ] Google Fonts (Text)
-* - [ ] Provider (Statemanagment)
+* - [x] Provider (Statemanagment)
 * - [ ] Go Router (Routing)
 * - [x] Http (API web handling)
 * - [ ] Native Spalsh and Launcher Icon (Bootup)
