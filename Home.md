@@ -11,6 +11,7 @@ ting å fikse i koden
 - [ ] Authentication & authorization
 - [ ] Pipelines for production and build
 - [ ] Unit testing
+- [ ] Flavors
 - [ ] Integration and API test
 - [ ] Some Good Framework examples like 
 * - [ ] Google Fonts (Text)
